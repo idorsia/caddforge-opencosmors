@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caddforge-opencosmors"
+version = "0.0.1"
+description = "CADDForge-maintained redistribution of the openCOSMO-RS Python implementation."
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [{ name = "thmsg" }]
+maintainers = [{ name = "Manuel Sellner", email = "manuel.sellner@idorsia.com" }]
+license = "LGPL-3.0-only"
+license-files = ["LICENSE", "COPYING", "COPYING.LESSER", "NOTICE"]
+dependencies = ["numpy", "scipy", "matplotlib", "pandas", "plotly", "rdkit"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.optional-dependencies]
+release = ["build>=1.2", "twine>=6", "tomli>=2; python_version < '3.11'"]
+
+[project.urls]
+Source = "https://github.com/idorsia/caddforge-opencosmors"
+Issues = "https://github.com/idorsia/caddforge-opencosmors/issues"
+"Upstream source" = "https://github.com/TUHH-TVT/openCOSMO-RS_py"
+"Upstream snapshot" = "https://github.com/TUHH-TVT/openCOSMO-RS_py/tree/64e42bbfa1d9eda93714d7a346d5cbfdeb8dc5d1"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["opencosmorspy*"]
+namespaces = false

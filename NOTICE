@@ -1,0 +1,15 @@
+CADDForge-maintained redistribution of openCOSMO-RS_py
+Upstream author listed in its package metadata: thmsg; upstream contributors retain their copyrights.
+Upstream: https://github.com/TUHH-TVT/openCOSMO-RS_py
+Exact source revision: 64e42bbfa1d9eda93714d7a346d5cbfdeb8dc5d1
+Distribution version: 0.0.1
+
+The scientific implementation in src/ is unchanged. Packaging changes:
+- Distribution name and post-release version; upstream import name retained.
+- Modern pyproject metadata, accurate LGPLv3 declaration, and explicit runtime dependencies.
+- Redistribution/readme/release/provenance documentation and complete licence texts.
+
+The upstream LICENSE is retained verbatim. LGPLv3 applies to this redistribution;
+CADDForge's separate MIT licence does not relicense these sources.
+The original README/setup.py GPLv2 declarations are superseded by the upstream
+licence change confirmed by the maintainer and the LGPLv3 LICENSE at this revision.

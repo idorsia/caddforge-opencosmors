@@ -1,0 +1,207 @@
+{
+  "repository": "https://github.com/TUHH-TVT/openCOSMO-RS_py",
+  "ref": "64e42bbfa1d9eda93714d7a346d5cbfdeb8dc5d1",
+  "commit": "64e42bbfa1d9eda93714d7a346d5cbfdeb8dc5d1",
+  "subdirectory": ".",
+  "distribution": "caddforge-opencosmors",
+  "version": "0.0.1",
+  "import_package": "opencosmorspy",
+  "upstream_package_version": "0.0.1",
+  "changed_upstream_files": [
+    "README.md",
+    "pyproject.toml",
+    "setup.py"
+  ],
+  "runtime_files": {
+    "src/__init__.py": {
+      "sha256": "e16f1596201850fd4a63680b27f603cb64e67176159be3d8ed78a4403fdb1700",
+      "executable": false
+    },
+    "src/opencosmorspy/__init__.py": {
+      "sha256": "b6d35d1e45f21ec0667cf030e0e2fb3c4bd3de17683d10615d05beda8edf4a0b",
+      "executable": false
+    },
+    "src/opencosmorspy/cosmo_visualizations.py": {
+      "sha256": "6edde05197f0a85307f671c8ac219d977e796abd783d26c78ae31966ca38a18a",
+      "executable": false
+    },
+    "src/opencosmorspy/cosmors.py": {
+      "sha256": "c8986d93c359e53f7e1c0875a7251f25f91787c5f94067fb0985457979f0c21e",
+      "executable": false
+    },
+    "src/opencosmorspy/helper_functions.py": {
+      "sha256": "1e6955465f9be82be78d0971684e784cda381f6713f2d4a3facefc3c1b8b720d",
+      "executable": false
+    },
+    "src/opencosmorspy/input_parsers.py": {
+      "sha256": "559eaeb9d8ba52a4b40cb417b2d02b8a49f5f5d8b19904d497ad42f4a489971b",
+      "executable": false
+    },
+    "src/opencosmorspy/molecules.py": {
+      "sha256": "5f17246da9129eb06b1e1a12a9bd2ccf870fab1cb5343038da17c6e5f6ee9a3b",
+      "executable": false
+    },
+    "src/opencosmorspy/parameterization.py": {
+      "sha256": "6349784789d255953146b4326be31cd1068956b006280700e1f4900506e8bcce",
+      "executable": false
+    },
+    "src/opencosmorspy/segtp_collection.py": {
+      "sha256": "802f6c3ba1a1eb0ac1436a230d1aa9baae9fd6df362ae0301086b609e3e3e60c",
+      "executable": false
+    }
+  },
+  "upstream_files": {
+    ".gitignore": {
+      "sha256": "1c045199032422efc83f935a3a21c14b2d257dd2bba4220f77bcb89222db71ca",
+      "executable": false
+    },
+    "LICENSE": {
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+      "executable": false
+    },
+    "README.md": {
+      "sha256": "a9bccd8ca699cd90f6328a7185a9263dfb8f3087c34bc6ec00b795c4a534552f",
+      "executable": false
+    },
+    "examples/cosmors_calculation.ipynb": {
+      "sha256": "f8bb3a7805ac2099141f576ce6038d42c3f5238d92b0204feb566a161351d3c0",
+      "executable": false
+    },
+    "pyproject.toml": {
+      "sha256": "4a017048064bf853e9f8ac4a774af07985c633c8bdd164a7ceb2438c350c2e54",
+      "executable": false
+    },
+    "setup.py": {
+      "sha256": "bba8d48770f4371c56d6bb2fe06e352ec28add78e3c4a4d0033d878c436476ea",
+      "executable": false
+    },
+    "src/__init__.py": {
+      "sha256": "e16f1596201850fd4a63680b27f603cb64e67176159be3d8ed78a4403fdb1700",
+      "executable": false
+    },
+    "src/opencosmorspy/__init__.py": {
+      "sha256": "b6d35d1e45f21ec0667cf030e0e2fb3c4bd3de17683d10615d05beda8edf4a0b",
+      "executable": false
+    },
+    "src/opencosmorspy/cosmo_visualizations.py": {
+      "sha256": "6edde05197f0a85307f671c8ac219d977e796abd783d26c78ae31966ca38a18a",
+      "executable": false
+    },
+    "src/opencosmorspy/cosmors.py": {
+      "sha256": "c8986d93c359e53f7e1c0875a7251f25f91787c5f94067fb0985457979f0c21e",
+      "executable": false
+    },
+    "src/opencosmorspy/helper_functions.py": {
+      "sha256": "1e6955465f9be82be78d0971684e784cda381f6713f2d4a3facefc3c1b8b720d",
+      "executable": false
+    },
+    "src/opencosmorspy/input_parsers.py": {
+      "sha256": "559eaeb9d8ba52a4b40cb417b2d02b8a49f5f5d8b19904d497ad42f4a489971b",
+      "executable": false
+    },
+    "src/opencosmorspy/molecules.py": {
+      "sha256": "5f17246da9129eb06b1e1a12a9bd2ccf870fab1cb5343038da17c6e5f6ee9a3b",
+      "executable": false
+    },
+    "src/opencosmorspy/parameterization.py": {
+      "sha256": "6349784789d255953146b4326be31cd1068956b006280700e1f4900506e8bcce",
+      "executable": false
+    },
+    "src/opencosmorspy/segtp_collection.py": {
+      "sha256": "802f6c3ba1a1eb0ac1436a230d1aa9baae9fd6df362ae0301086b609e3e3e60c",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/C2H2Cl4_001_1112tetrachloroethane/COSMO_TZVPD/C2H2Cl4_001_1112tetrachloroethane_CnfS1_c000.orcacosmo": {
+      "sha256": "f7b08aa751da0dd90f8b465bf320a663ae477831ff053a7f64952c2261705a78",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/C2H2Cl4_001_1112tetrachloroethane/slurm-84643.out": {
+      "sha256": "c95a2e219845ec49d530753bed8f4b8b75c548262d99393cdba6243a7d194d8f",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/C2H5NO_002_Acetamide/COSMO_TZVPD/C2H5NO_002_Acetamide_CnfS1_c000.orcacosmo": {
+      "sha256": "ef069bedb00a29dc0f002228959568e08c4aad1ac633c0ce9d4847b0fcd3c48f",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/C2H5NO_002_Acetamide/slurm-84661.out": {
+      "sha256": "aa8bfc4d8c743c671727a0c9710736680904f10c1b5deb47d0b5ed216b8d61bd",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/CH4O_001_methanol/COSMO_TZVPD/CH4O_001_methanol_c000.orcacosmo": {
+      "sha256": "e6ba47af29758c3d4b4c762efc89458bdd5947bd634623b911488e303b10be53",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/CH4O_001_methanol/slurm-84631.out": {
+      "sha256": "c77107845ccf6b1b4cc1e1660874301c539841b16fa54ac1031227eaebbfd6df",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/H2O/COSMO_TZVPD/H2O_c000.orcacosmo": {
+      "sha256": "3bef73621d451e4be68235bfcf9f3f01f7522d52bceab9f9f6816e2d3df71023",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/H2O/slurm-84634.out": {
+      "sha256": "dbcb2d42be654e45655f1d9a8685ca612707f35a91ded16baae60ee92b56578d",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/OLD_C2H2Cl4_001_1112tetrachloroethane/COSMO_TZVPD/C2H2Cl4_001_1112tetrachloroethane_CnfS1_c000.orcacosmo": {
+      "sha256": "470103f7da4b6f5e8995e138df53bb748653121e49095e45ba61aaf313ccad3d",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/OLD_C2H5NO_002_Acetamide/COSMO_TZVPD/C2H5NO_002_Acetamide_CnfS1_c000.orcacosmo": {
+      "sha256": "910d57c072e2cf85a2e44a10fa440a6165ef937e21e6960e1b90315543501747",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/OLD_CH4O_001_methanol/COSMO_TZVPD/CH4O_001_methanol_c000.orcacosmo": {
+      "sha256": "3732d7368988af4658ff671c1695b439eabfe828ab6ca2d6bdeb5f390f2aa558",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/OLD_H2O_001/COSMO_TZVPD/H2O_c000.orcacosmo": {
+      "sha256": "ac82cf4dc1d463164878e8f9e55b5608f620d284b1233e8c0a6a239f88348830",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/acetaminophen.orcacosmo": {
+      "sha256": "7ce7ad754be951e48ef36007801ee4efc5e2b1ef8f0a375e280b23be01d4a32f",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/acetic_acid.orcacosmo": {
+      "sha256": "518f4316ed40bff1fab58437ef84ea83d2c2797637bc0b7f76d1dac9eb85479d",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/acetone.orcacosmo": {
+      "sha256": "50fde6496a467b2ebe6447ac33a20b31d3d78c83165ce438ca6575c575aa37a5",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/benzene.orcacosmo": {
+      "sha256": "292439031322c49f9ebbeaf7520e29033cfe01e1f2c4437b5502acd3e86f4d44",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/cyclohexane.orcacosmo": {
+      "sha256": "6e8dd97fbfefa8460aec247c5d43860dd53f59d8c5fe776efe104c107d00a78b",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/ethanol.orcacosmo": {
+      "sha256": "21f9cd785a1994f5b1a6f4d9ababf839caef535a7fc2d7a6606c7f879fe5f398",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/ethanol.xyz": {
+      "sha256": "d036e8b3880fe2e66f7337e140ade6ef8e451c9203f57f6e7ca79fecbc23ebf8",
+      "executable": false
+    },
+    "tests/COSMO_ORCA/water.orcacosmo": {
+      "sha256": "2e87eda7130ba166f642baf7235d3d132332711a2c4bc97225ff04bdb7663ccf",
+      "executable": false
+    },
+    "tests/test_cosmors.py": {
+      "sha256": "cb37335e823df3f21bff49c045f797d8e5f9598aa3eb9fc3151dc08b615f9171",
+      "executable": false
+    },
+    "tests/test_cosmors_integration.py": {
+      "sha256": "f335b464e09ce23390bbdaab8752b7e4b6463b1e2ec834c5bbc28f254b8ae4ea",
+      "executable": false
+    },
+    "tests/test_input_parsers_orca.py": {
+      "sha256": "b82809ac757fa9b641c5b550ec079aea1161ab07b77e59d2cad4efc69c2ff13d",
+      "executable": false
+    }
+  }
+}

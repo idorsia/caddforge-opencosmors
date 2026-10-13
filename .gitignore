@@ -1,0 +1,10 @@
+# Generated files and local environments; scientific input fixtures remain tracked.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
